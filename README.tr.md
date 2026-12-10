@@ -40,7 +40,7 @@ Süreçleri otomatize etmek, karmaşık iş problemlerini çözmek ve değer yar
 <br/>
 
 ### 🏅 Sertifikalar
-<a href="https://www.credly.com/users/salihoglueyup"><img src="https://img.shields.io/badge/Anthropic-Sertifikalı-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" /></a> <a href="https://www.credly.com/users/salihoglueyup"><img src="https://img.shields.io/badge/AWS-Sol._Architect-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" /></a> <a href="https://cloud.google.com/training"><img src="https://img.shields.io/badge/Google-GenAI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /></a>
+<a href="https://www.credly.com/users/salihoglueyup"><img src="https://img.shields.io/badge/Anthropic-Sertifikalı-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" /></a> <a href="https://cloud.google.com/training"><img src="https://img.shields.io/badge/Google-GenAI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /></a>
 
 </td>
 <td width="50%" valign="top">
