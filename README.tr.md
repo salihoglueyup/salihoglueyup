@@ -7,7 +7,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&pause=1000&color=333333&center=true&vCenter=true&width=800&lines=Full+Stack+Yaz%C4%B1l%C4%B1m+M%C3%BChendisi;Yapay+Zeka+%26+LLM+Entegrat%C3%B6r%C3%BC;3D+Teknik+Sanat%C3%A7%C4%B1;Global+ve+Ak%C4%B1ll%C4%B1+%C3%87%C3%B6z%C3%BCmler" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&pause=1000&color=333333&center=true&vCenter=true&width=800&lines=Yapay+Zek%C3%A2+Sistem+Analisti;Full-Stack+Developer;3D+Teknik+Sanat%C3%A7%C4%B1;Global+ve+Ak%C4%B1ll%C4%B1+%C3%87%C3%B6z%C3%BCmler" alt="Typing SVG" />
   </a>
 </div>
 
@@ -28,7 +28,7 @@
 <tr>
 <td width="50%" valign="top">
   
-**Ben, ölçeklenebilir, akıllı ve uluslararası web uygulamaları geliştirmeye odaklanmış bir Full Stack Geliştirici ve Yapay Zeka Entegratörüyüm.** 
+**Ben, ölçeklenebilir, akıllı ve uluslararası web uygulamaları geliştirmeye odaklanmış bir Yapay Zekâ Sistem Analisti ve Full-Stack Developer'ım.** 
 
 Süreçleri otomatize etmek, karmaşık iş problemlerini çözmek ve değer yaratmak için modern web mimarilerini gelişmiş yapay zeka teknolojileriyle birleştiriyorum. Uzmanlık alanım, backend altyapıları tasarlamaktan LLM entegrasyonlarına ve 3D modellemeye kadar uzanmaktadır.
 
@@ -108,7 +108,7 @@ Süreçleri otomatize etmek, karmaşık iş problemlerini çözmek ve değer yar
         <h3>🛡️ CyberGuard AI</h3>
         <p><i>Gelişmiş yapay zeka destekli siber güvenlik analiz ve anlık tehdit algılama sistemi.</i></p>
         <br/>
-        <code>[ Python | PyTorch | AWS ]</code>
+        <code>[ Python | TensorFlow | FastAPI ]</code>
         <br/><br/>
         <a href="https://github.com/salihoglueyup/CyberGuard_AI"><b>🔗 Projeyi İncele</b></a>
       </td>
@@ -116,17 +116,17 @@ Süreçleri otomatize etmek, karmaşık iş problemlerini çözmek ve değer yar
         <h3>🎓 UBIS</h3>
         <p><i>Akademik süreçler ve öğrenci yönetimi için geliştirilmiş kapsamlı Üniversite Bilgi Sistemi.</i></p>
         <br/>
-        <code>[ Django | PostgreSQL | Next.js ]</code>
+        <code>[ React | Express | MongoDB ]</code>
         <br/><br/>
-        <a href="https://github.com/salihoglueyup/UBIS"><b>🔗 Projeyi İncele</b></a>
+        <a href="https://github.com/salihoglueyup/University-Information-System"><b>🔗 Projeyi İncele</b></a>
       </td>
       <td width="33%" valign="top">
-        <h3>🏢 Metazon 360</h3>
-        <p><i>CRM, ERP ve İK modüllerini tek çatıda toplayan hepsi bir arada şirket içi yönetim platformu.</i></p>
+        <h3>💼 Portfolyo</h3>
+        <p><i>Hizmetlerimi, projelerimi ve deneyimimi anlatan kişisel sitem; Next.js ve MDX.</i></p>
         <br/>
-        <code>[ React | Node.js | Docker ]</code>
+        <code>[ Next.js | TypeScript | MDX ]</code>
         <br/><br/>
-        <a href="https://github.com/salihoglueyup/Metazon-360"><b>🔗 Projeyi İncele</b></a>
+        <a href="https://github.com/salihoglueyup/portfolio"><b>🔗 Projeyi İncele</b></a>
       </td>
     </tr>
   </table>

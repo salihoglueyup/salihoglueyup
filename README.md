@@ -7,7 +7,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&pause=1000&color=333333&center=true&vCenter=true&width=800&lines=Full+Stack+Software+Engineer;AI+%26+LLM+Integrator;3D+Technical+Artist;Building+Intelligent+Global+Solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&pause=1000&color=333333&center=true&vCenter=true&width=800&lines=AI+Systems+Analyst;Full-Stack+Developer;3D+Technical+Artist;Building+Intelligent+Global+Solutions" alt="Typing SVG" />
   </a>
 </div>
 
@@ -28,7 +28,7 @@
 <tr>
 <td width="50%" valign="top">
   
-**I am a Full Stack Developer and AI Integrator focused on building scalable, intelligent, and global web applications.** 
+**I am an AI Systems Analyst and Full-Stack Developer focused on building scalable, intelligent, and global web applications.** 
 
 I combine modern web architectures with advanced AI technologies to automate processes, solve complex business problems, and deliver impactful solutions. My expertise spans from designing backend infrastructures to integrating LLMs and creating 3D models.
 
@@ -108,7 +108,7 @@ I combine modern web architectures with advanced AI technologies to automate pro
         <h3>🛡️ CyberGuard AI</h3>
         <p><i>Advanced AI-driven cybersecurity analysis and threat detection system.</i></p>
         <br/>
-        <code>[ Python | PyTorch | AWS ]</code>
+        <code>[ Python | TensorFlow | FastAPI ]</code>
         <br/><br/>
         <a href="https://github.com/salihoglueyup/CyberGuard_AI"><b>🔗 View Project</b></a>
       </td>
@@ -116,17 +116,17 @@ I combine modern web architectures with advanced AI technologies to automate pro
         <h3>🎓 UBIS</h3>
         <p><i>Comprehensive University Information System for academic and student management.</i></p>
         <br/>
-        <code>[ Django | PostgreSQL | Next.js ]</code>
+        <code>[ React | Express | MongoDB ]</code>
         <br/><br/>
-        <a href="https://github.com/salihoglueyup/UBIS"><b>🔗 View Project</b></a>
+        <a href="https://github.com/salihoglueyup/University-Information-System"><b>🔗 View Project</b></a>
       </td>
       <td width="33%" valign="top">
-        <h3>🏢 Metazon 360</h3>
-        <p><i>All-in-one corporate management platform featuring CRM, ERP, and HR modules.</i></p>
+        <h3>💼 Portfolio</h3>
+        <p><i>My personal site: services, projects and experience, built with Next.js and MDX.</i></p>
         <br/>
-        <code>[ React | Node.js | Docker ]</code>
+        <code>[ Next.js | TypeScript | MDX ]</code>
         <br/><br/>
-        <a href="https://github.com/salihoglueyup/Metazon-360"><b>🔗 View Project</b></a>
+        <a href="https://github.com/salihoglueyup/portfolio"><b>🔗 View Project</b></a>
       </td>
     </tr>
   </table>
