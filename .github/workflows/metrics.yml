@@ -18,10 +18,23 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: salihoglueyup
           template: classic
-          # Header only: the other sections are mostly zeros, and GitHub already
-          # shows the contribution calendar below the README.
-          base: header
+          base: header, activity, community, repositories, metadata
           config_timezone: Europe/Istanbul
+          # Extra room below, or the last line is cut off with Windows fonts
+          config_padding: 0, 28 + 11%
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
           plugin_languages: yes
-          plugin_languages_details: percentage
-          plugin_languages_threshold: 1%
+          plugin_languages_details: bytes-size, percentage
+          plugin_lines: yes
+          # GitHub computes line stats lazily; wait, then ask again (otherwise 0)
+          plugin_lines_delay: 30
+          # Portfolio colours instead of GitHub blue and green
+          extras_css: |
+            h1, h2, h3 { color: #4a7bab !important; }
+            h1 svg, h2 svg, h3 svg { fill: #4a7bab !important; }
+            [fill="#ebedf0"] { fill: #7c8891; fill-opacity: .28; }
+            [fill="#9be9a8"] { fill: #a9c0d8; }
+            [fill="#40c463"] { fill: #7fa0c1; }
+            [fill="#30a14e"] { fill: #557da5; }
+            [fill="#216e39"] { fill: #3a6a9e; }

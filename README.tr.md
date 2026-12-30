@@ -1,9 +1,18 @@
 <div align="right">
-  <a href="README.md"><img src="https://img.shields.io/badge/English-blue?style=flat-square" alt="English" /></a>
-  <a href="README.tr.md"><img src="https://img.shields.io/badge/T%C3%BCrk%C3%A7e-red?style=flat-square" alt="Türkçe" /></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/English-48525A?style=flat-square" alt="English" /></a>
+  <a href="README.tr.md"><img src="https://img.shields.io/badge/T%C3%BCrk%C3%A7e-2D5480?style=flat-square" alt="Türkçe" /></a>
 </div>
 
-<h1 align="center">Eyüp Zeki Salihoğlu</h1>
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner.svg" alt="Eyüp Zeki Salihoğlu" width="100%">
+  </picture>
+</div>
+
+<br/>
 
 <p align="center">
   <b>Yapay Zekâ Sistem Analisti · Full-Stack Developer</b><br/>
@@ -11,11 +20,11 @@
 </p>
 
 <p align="center">
-  <a href="https://salihoglueyup.vercel.app"><img src="https://img.shields.io/badge/Portfolyo-2B5A8C?style=for-the-badge" alt="Portfolyo" /></a>
-  <a href="https://salihoglueyup.vercel.app/ozgecmis"><img src="https://img.shields.io/badge/%C3%96zge%C3%A7mi%C5%9F-2B5A8C?style=for-the-badge" alt="Özgeçmiş" /></a>
-  <a href="https://linkedin.com/in/eyupzekisalihoglu"><img src="https://img.shields.io/badge/LinkedIn-2B5A8C?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://salihoglueyup.medium.com"><img src="https://img.shields.io/badge/Medium-2B5A8C?style=for-the-badge" alt="Medium" /></a>
-  <a href="mailto:eyupzekisalihoglu@gmail.com"><img src="https://img.shields.io/badge/E--posta-2B5A8C?style=for-the-badge" alt="E-posta" /></a>
+  <a href="https://salihoglueyup.vercel.app"><img src="https://img.shields.io/badge/Portfolyo-2D5480?style=for-the-badge" alt="Portfolyo" /></a>
+  <a href="https://salihoglueyup.vercel.app/ozgecmis"><img src="https://img.shields.io/badge/%C3%96zge%C3%A7mi%C5%9F-2D5480?style=for-the-badge" alt="Özgeçmiş" /></a>
+  <a href="https://linkedin.com/in/eyupzekisalihoglu"><img src="https://img.shields.io/badge/LinkedIn-2D5480?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://salihoglueyup.medium.com"><img src="https://img.shields.io/badge/Medium-2D5480?style=for-the-badge" alt="Medium" /></a>
+  <a href="mailto:eyupzekisalihoglu@gmail.com"><img src="https://img.shields.io/badge/E--posta-2D5480?style=for-the-badge" alt="E-posta" /></a>
 </p>
 
 <p align="center"><sub>📍 İstanbul, Türkiye (UTC+3) · Şu an kısa projelere, 2028'den itibaren tam zamanlı işe açığım</sub></p>
@@ -82,18 +91,18 @@ Kayıtlı ağ trafiğindeki saldırıları derin öğrenmeyle ayırt etmeyi deni
 ## Teknolojiler
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Python-48525A?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-48525A?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-48525A?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-48525A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-48525A?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/FastAPI-48525A?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/TensorFlow-48525A?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Anthropic_Claude-48525A?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
+  <img src="https://img.shields.io/badge/Ollama-48525A?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/PostgreSQL-48525A?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-48525A?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Docker-48525A?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 **Kullandığım diğerleri:** OpenAI, Google Gemini, xAI Grok, Kimi AI, PyTorch, Pandas, AWS, SQLite, MySQL, SQLAlchemy<br/>
@@ -110,9 +119,9 @@ Kayıtlı ağ trafiğindeki saldırıları derin öğrenmeyle ayırt etmeyi deni
 ## GitHub etkinliği
 
 <p align="center">
-  <img src="github-metrics.svg" alt="GitHub Metrikleri" width="480" />
+  <img src="github-metrics.svg" alt="GitHub Metrikleri" width="80%" />
 </p>
 
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=salihoglueyup.salihoglueyup&left_text=Profil%20Ziyareti&right_color=%230e75b6&left_color=%23555555&style=flat-square" alt="Profil ziyareti" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=salihoglueyup.salihoglueyup&left_text=Profil%20Ziyareti&right_color=%232d5480&left_color=%2348525a&style=flat-square" alt="Profil ziyareti" />
 </p>

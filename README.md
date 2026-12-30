@@ -1,9 +1,18 @@
 <div align="right">
-  <a href="README.md"><img src="https://img.shields.io/badge/English-blue?style=flat-square" alt="English" /></a>
-  <a href="README.tr.md"><img src="https://img.shields.io/badge/T%C3%BCrk%C3%A7e-red?style=flat-square" alt="Türkçe" /></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/English-2D5480?style=flat-square" alt="English" /></a>
+  <a href="README.tr.md"><img src="https://img.shields.io/badge/T%C3%BCrk%C3%A7e-48525A?style=flat-square" alt="Türkçe" /></a>
 </div>
 
-<h1 align="center">Eyüp Zeki Salihoğlu</h1>
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner.svg" alt="Eyüp Zeki Salihoğlu" width="100%">
+  </picture>
+</div>
+
+<br/>
 
 <p align="center">
   <b>AI Systems Analyst · Full-Stack Developer</b><br/>
@@ -11,11 +20,11 @@
 </p>
 
 <p align="center">
-  <a href="https://salihoglueyup.vercel.app/en"><img src="https://img.shields.io/badge/Portfolio-2B5A8C?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://salihoglueyup.vercel.app/en/resume"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-2B5A8C?style=for-the-badge" alt="Résumé" /></a>
-  <a href="https://linkedin.com/in/eyupzekisalihoglu"><img src="https://img.shields.io/badge/LinkedIn-2B5A8C?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://salihoglueyup.medium.com"><img src="https://img.shields.io/badge/Medium-2B5A8C?style=for-the-badge" alt="Medium" /></a>
-  <a href="mailto:eyupzekisalihoglu@gmail.com"><img src="https://img.shields.io/badge/Email-2B5A8C?style=for-the-badge" alt="Email" /></a>
+  <a href="https://salihoglueyup.vercel.app/en"><img src="https://img.shields.io/badge/Portfolio-2D5480?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://salihoglueyup.vercel.app/en/resume"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-2D5480?style=for-the-badge" alt="Résumé" /></a>
+  <a href="https://linkedin.com/in/eyupzekisalihoglu"><img src="https://img.shields.io/badge/LinkedIn-2D5480?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://salihoglueyup.medium.com"><img src="https://img.shields.io/badge/Medium-2D5480?style=for-the-badge" alt="Medium" /></a>
+  <a href="mailto:eyupzekisalihoglu@gmail.com"><img src="https://img.shields.io/badge/Email-2D5480?style=for-the-badge" alt="Email" /></a>
 </p>
 
 <p align="center"><sub>📍 Istanbul, Türkiye (UTC+3) · Open to short projects now, full-time from 2028</sub></p>
@@ -82,18 +91,18 @@ A bilingual, multi-page showcase site with a 3D globe, prerendered pages and aut
 ## Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Python-48525A?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-48525A?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-48525A?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-48525A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-48525A?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/FastAPI-48525A?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/TensorFlow-48525A?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Anthropic_Claude-48525A?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
+  <img src="https://img.shields.io/badge/Ollama-48525A?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/PostgreSQL-48525A?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-48525A?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Docker-48525A?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 **Also used:** OpenAI, Google Gemini, xAI Grok, Kimi AI, PyTorch, Pandas, AWS, SQLite, MySQL, SQLAlchemy<br/>
@@ -110,9 +119,9 @@ A bilingual, multi-page showcase site with a 3D globe, prerendered pages and aut
 ## GitHub activity
 
 <p align="center">
-  <img src="github-metrics.svg" alt="GitHub Metrics" width="480" />
+  <img src="github-metrics.svg" alt="GitHub Metrics" width="80%" />
 </p>
 
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=salihoglueyup.salihoglueyup&left_text=Profile%20Views&right_color=%230e75b6&left_color=%23555555&style=flat-square" alt="Profile views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=salihoglueyup.salihoglueyup&left_text=Profile%20Views&right_color=%232d5480&left_color=%2348525a&style=flat-square" alt="Profile views" />
 </p>
