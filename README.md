@@ -90,30 +90,20 @@ A bilingual, multi-page showcase site with a 3D globe, prerendered pages and aut
 
 ## Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/Python-48525A?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-48525A?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-48525A?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-48525A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-48525A?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/FastAPI-48525A?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/TensorFlow-48525A?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Anthropic_Claude-48525A?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
-  <img src="https://img.shields.io/badge/Ollama-48525A?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/PostgreSQL-48525A?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-48525A?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-48525A?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/en/tech-ai-dark.svg"><img src="assets/cards/en/tech-ai.svg" alt="AI and machine learning: Claude, OpenAI, Google Gemini, xAI Grok, Kimi AI, Ollama, TensorFlow, PyTorch" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/en/tech-data-dark.svg"><img src="assets/cards/en/tech-data.svg" alt="Data and infrastructure: PostgreSQL, MongoDB, MySQL, SQLite, SQLAlchemy, Pandas, Docker, AWS" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/en/tech-web-dark.svg"><img src="assets/cards/en/tech-web.svg" alt="Web and backend: TypeScript, Python, React, FastAPI, Next.js, Node.js" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/en/tech-tools-dark.svg"><img src="assets/cards/en/tech-tools.svg" alt="3D and tools: Blender, VS Code, ComfyUI, Claude Code, StabilityMatrix, Google Antigravity" width="396"></picture>
 </p>
-
-**Also used:** OpenAI, Google Gemini, xAI Grok, Kimi AI, PyTorch, Pandas, AWS, SQLite, MySQL, SQLAlchemy<br/>
-**3D and creative:** Blender, ComfyUI, StabilityMatrix<br/>
-**Tools:** VS Code, Claude Code, Google Antigravity
 
 ## Certifications
 
-<p>
-  <img src="https://img.shields.io/badge/Anthropic-Certified-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" />
-  <img src="https://img.shields.io/badge/Google-GenAI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google GenAI" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/en/cert-siber-vatan-dark.svg"><img src="assets/cards/en/cert-siber-vatan.svg" alt="Cyber security programme: Red Team and Blue Team, Siber Vatan, Nov 2025 – Mar 2026" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/en/cert-anthropic-dark.svg"><img src="assets/cards/en/cert-anthropic.svg" alt="AI courses, Anthropic Academy, 2026" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/en/cert-microsoft-dark.svg"><img src="assets/cards/en/cert-microsoft.svg" alt="Career Essentials in Generative AI, Microsoft and LinkedIn, 2026" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/en/cert-akbank-dark.svg"><img src="assets/cards/en/cert-akbank.svg" alt="Akbank GenAI Bootcamp, Global AI Hub, 2026" width="396"></picture>
 </p>
 
 ## GitHub activity

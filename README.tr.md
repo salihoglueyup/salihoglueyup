@@ -90,30 +90,20 @@ Kayıtlı ağ trafiğindeki saldırıları derin öğrenmeyle ayırt etmeyi deni
 
 ## Teknolojiler
 
-<p>
-  <img src="https://img.shields.io/badge/Python-48525A?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-48525A?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-48525A?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-48525A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-48525A?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/FastAPI-48525A?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/TensorFlow-48525A?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Anthropic_Claude-48525A?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
-  <img src="https://img.shields.io/badge/Ollama-48525A?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/PostgreSQL-48525A?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-48525A?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-48525A?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tr/tech-ai-dark.svg"><img src="assets/cards/tr/tech-ai.svg" alt="Yapay zekâ ve makine öğrenmesi: Claude, OpenAI, Google Gemini, xAI Grok, Kimi AI, Ollama, TensorFlow, PyTorch" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tr/tech-data-dark.svg"><img src="assets/cards/tr/tech-data.svg" alt="Veri ve altyapı: PostgreSQL, MongoDB, MySQL, SQLite, SQLAlchemy, Pandas, Docker, AWS" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tr/tech-web-dark.svg"><img src="assets/cards/tr/tech-web.svg" alt="Web ve sunucu: TypeScript, Python, React, FastAPI, Next.js, Node.js" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tr/tech-tools-dark.svg"><img src="assets/cards/tr/tech-tools.svg" alt="3D ve araçlar: Blender, VS Code, ComfyUI, Claude Code, StabilityMatrix, Google Antigravity" width="396"></picture>
 </p>
-
-**Kullandığım diğerleri:** OpenAI, Google Gemini, xAI Grok, Kimi AI, PyTorch, Pandas, AWS, SQLite, MySQL, SQLAlchemy<br/>
-**3D ve yaratıcı:** Blender, ComfyUI, StabilityMatrix<br/>
-**Araçlar:** VS Code, Claude Code, Google Antigravity
 
 ## Sertifikalar
 
-<p>
-  <img src="https://img.shields.io/badge/Anthropic-Sertifikal%C4%B1-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" />
-  <img src="https://img.shields.io/badge/Google-GenAI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google GenAI" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tr/cert-siber-vatan-dark.svg"><img src="assets/cards/tr/cert-siber-vatan.svg" alt="Siber Güvenlik Programı: Red Team ve Blue Team, Siber Vatan, Kas 2025 – Mar 2026" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tr/cert-anthropic-dark.svg"><img src="assets/cards/tr/cert-anthropic.svg" alt="Yapay zekâ eğitimleri, Anthropic Academy, 2026" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tr/cert-microsoft-dark.svg"><img src="assets/cards/tr/cert-microsoft.svg" alt="Career Essentials in Generative AI, Microsoft ve LinkedIn, 2026" width="396"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tr/cert-akbank-dark.svg"><img src="assets/cards/tr/cert-akbank.svg" alt="Akbank GenAI Bootcamp, Global AI Hub, 2026" width="396"></picture>
 </p>
 
 ## GitHub etkinliği
