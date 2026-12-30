@@ -29,30 +29,53 @@
 
 ## Seçili projeler
 
-<div align="center">
-  <a href="https://salihoglueyup.vercel.app/projeler/universite-bilgi-sistemi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/ubis-dark.png"><img src="assets/projects/tr/ubis.png" alt="Üniversite Bilgi Sistemi" width="410"></picture></a>
-  <a href="https://salihoglueyup.vercel.app/projeler/cyberguard-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/cyberguard-dark.png"><img src="assets/projects/tr/cyberguard.png" alt="CyberGuard AI" width="410"></picture></a>
-  <a href="https://salihoglueyup.vercel.app/projeler/univercity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/univercity-dark.png"><img src="assets/projects/tr/univercity.png" alt="UniverCity" width="410"></picture></a>
-  <a href="https://salihoglueyup.vercel.app/projeler/ecozyon-tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/ecozyon-dark.png"><img src="assets/projects/tr/ecozyon.png" alt="Ecozyon Tech" width="410"></picture></a>
-</div>
+<a href="https://salihoglueyup.vercel.app/projeler/universite-bilgi-sistemi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/ubis-dark.png"><img src="assets/projects/tr/ubis.png" alt="Üniversite Bilgi Sistemi" align="right" width="340"></picture></a>
 
-<br/>
+### Üniversite Bilgi Sistemi
 
-**Üniversite Bilgi Sistemi** · [Proje sayfası](https://salihoglueyup.vercel.app/projeler/universite-bilgi-sistemi) · [Kod](https://github.com/salihoglueyup/University-Information-System)<br/>
-Öğrenci, akademisyen ve yönetici ekranları, anlık mesajlaşma. JWT, CSRF koruması ve Google ile giriş; Docker ve Kubernetes dosyaları. Örnek veriyle çalışan bir çalışma projesi.<br/>
+Öğrenci, akademisyen ve yönetici ekranları, anlık mesajlaşma. JWT, CSRF koruması ve Google ile giriş; Docker ve Kubernetes dosyaları. Örnek veriyle çalışan bir çalışma projesi.
+
 <sub>React · Express · MongoDB · Redis · Socket.io</sub>
 
-**CyberGuard AI** · [Proje sayfası](https://salihoglueyup.vercel.app/projeler/cyberguard-ai) · [Kod](https://github.com/salihoglueyup/CyberGuard_AI)<br/>
-Kayıtlı ağ trafiğindeki saldırıları derin öğrenmeyle ayırt etmeyi deniyor; canlı trafiğe bağlı değil. [Yüzde 99,96 doğruluğun neden güvenilir olmadığını](https://salihoglueyup.vercel.app/yazilar/cyberguard-olcum-hatasi) da yazdım.<br/>
+[Proje sayfası](https://salihoglueyup.vercel.app/projeler/universite-bilgi-sistemi) · [Kod](https://github.com/salihoglueyup/University-Information-System)
+
+<br clear="both"/>
+
+<a href="https://salihoglueyup.vercel.app/projeler/cyberguard-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/cyberguard-dark.png"><img src="assets/projects/tr/cyberguard.png" alt="CyberGuard AI" align="right" width="340"></picture></a>
+
+### CyberGuard AI
+
+Kayıtlı ağ trafiğindeki saldırıları derin öğrenmeyle ayırt etmeyi deniyor; canlı trafiğe bağlı değil. [Yüzde 99,96 doğruluğun neden güvenilir olmadığını](https://salihoglueyup.vercel.app/yazilar/cyberguard-olcum-hatasi) da yazdım.
+
 <sub>Python · TensorFlow · FastAPI · React</sub>
 
-**UniverCity** · [Proje sayfası](https://salihoglueyup.vercel.app/projeler/univercity) · [Kod](https://github.com/salihoglueyup/UniverCity-Universite-Rehber-Asistani)<br/>
-Üniversitelerle ilgili soruları kaynak göstererek yanıtlayan bir RAG asistanı. Örnek veriyle çalışır.<br/>
+[Proje sayfası](https://salihoglueyup.vercel.app/projeler/cyberguard-ai) · [Kod](https://github.com/salihoglueyup/CyberGuard_AI)
+
+<br clear="both"/>
+
+<a href="https://salihoglueyup.vercel.app/projeler/univercity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/univercity-dark.png"><img src="assets/projects/tr/univercity.png" alt="UniverCity" align="right" width="340"></picture></a>
+
+### UniverCity
+
+Üniversitelerle ilgili soruları kaynak göstererek yanıtlayan bir RAG asistanı. Örnek veriyle çalışır.
+
 <sub>Python · Haystack · Gemini · Streamlit</sub>
 
-**Ecozyon Tech** · [Proje sayfası](https://salihoglueyup.vercel.app/projeler/ecozyon-tech) · [Kod](https://github.com/salihoglueyup/EcozyonTech) · [Canlı site](https://ecozyon-tech.vercel.app)<br/>
-3D küresi, önceden üretilen sayfaları ve otomatik testleri olan çok sayfalı, iki dilli tanıtım sitesi.<br/>
+[Proje sayfası](https://salihoglueyup.vercel.app/projeler/univercity) · [Kod](https://github.com/salihoglueyup/UniverCity-Universite-Rehber-Asistani)
+
+<br clear="both"/>
+
+<a href="https://salihoglueyup.vercel.app/projeler/ecozyon-tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/ecozyon-dark.png"><img src="assets/projects/tr/ecozyon.png" alt="Ecozyon Tech" align="right" width="340"></picture></a>
+
+### Ecozyon Tech
+
+3D küresi, önceden üretilen sayfaları ve otomatik testleri olan çok sayfalı, iki dilli tanıtım sitesi.
+
 <sub>React · Vite · Three.js · Vercel</sub>
+
+[Proje sayfası](https://salihoglueyup.vercel.app/projeler/ecozyon-tech) · [Kod](https://github.com/salihoglueyup/EcozyonTech) · [Canlı site](https://ecozyon-tech.vercel.app)
+
+<br clear="both"/>
 
 [Bütün projeler →](https://salihoglueyup.vercel.app/projeler)
 
@@ -87,7 +110,7 @@ Kayıtlı ağ trafiğindeki saldırıları derin öğrenmeyle ayırt etmeyi deni
 ## GitHub etkinliği
 
 <p align="center">
-  <img src="github-metrics.svg" alt="GitHub Metrikleri" width="80%" />
+  <img src="github-metrics.svg" alt="GitHub Metrikleri" width="480" />
 </p>
 
 <p align="center">
