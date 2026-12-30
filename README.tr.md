@@ -137,7 +137,7 @@ Süreçleri otomatize etmek, karmaşık iş problemlerini çözmek ve değer yar
 
 <div align="center">
   <a href="https://linkedin.com/in/eyupzekisalihoglu"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@eyupzekisalihoglu"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://salihoglueyup.medium.com"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="mailto:eyupzekisalihoglu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </div>
 
