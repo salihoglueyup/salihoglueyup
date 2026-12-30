@@ -1,13 +1,16 @@
 <div align="right">
-  <a href="README.md" title="English"><img src="https://img.shields.io/badge/English-blue?style=flat-square&logo=us" alt="English"/></a>
-  <a href="README.tr.md" title="Türkçe"><img src="https://img.shields.io/badge/Türkçe-red?style=flat-square&logo=tr" alt="Türkçe"/></a>
+  <a href="README.md" title="English"><img src="https://img.shields.io/badge/English-blue?style=flat-square" alt="English"/></a>
+  <a href="README.tr.md" title="Türkçe"><img src="https://img.shields.io/badge/Türkçe-red?style=flat-square" alt="Türkçe"/></a>
 </div>
 
 <br/>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&pause=1000&color=333333&center=true&vCenter=true&width=800&lines=AI+Systems+Analyst;Full-Stack+Developer;3D+Technical+Artist;Building+Intelligent+Global+Solutions" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&pause=1000&color=E6EDF3&center=true&vCenter=true&width=800&lines=AI+Systems+Analyst;Full-Stack+Developer;3D+Technical+Artist;Building+Intelligent+Global+Solutions">
+      <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&pause=1000&color=333333&center=true&vCenter=true&width=800&lines=AI+Systems+Analyst;Full-Stack+Developer;3D+Technical+Artist;Building+Intelligent+Global+Solutions" alt="Typing SVG" />
+    </picture>
   </a>
 </div>
 
@@ -17,7 +20,7 @@
   <a href="mailto:eyupzekisalihoglu@gmail.com">
     <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=flat-square&logo=clockify" alt="Open to Work"/>
   </a>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=salihoglueyup.salihoglueyup&left_text=Profile%20Views&right_color=%230e75b6&left_color=555555&style=flat-square" alt="visitor badge"/>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=salihoglueyup.salihoglueyup&left_text=Profile%20Views&right_color=%230e75b6&left_color=%23555555&style=flat-square" alt="visitor badge"/>
 </div>
 
 ---
@@ -40,46 +43,46 @@ I combine modern web architectures with advanced AI technologies to automate pro
 <br/>
 
 ### 🏅 Certifications
-<a href="https://www.credly.com/users/salihoglueyup"><img src="https://img.shields.io/badge/Anthropic-Certified-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" /></a> <a href="https://cloud.google.com/training"><img src="https://img.shields.io/badge/Google-GenAI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /></a>
+<img src="https://img.shields.io/badge/Anthropic-Certified-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" /> <img src="https://img.shields.io/badge/Google-GenAI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧠 AI & Data Engineering
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/xAI_Grok-000000?style=flat-square&logo=x&logoColor=white" />
-<img src="https://img.shields.io/badge/Kimi_AI-FF4500?style=flat-square&logo=ai&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama_(Local_LLM)-000000?style=flat-square&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="assets/badges/openai.svg" alt="OpenAI" />
+<img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=google&logoColor=white" alt="Google Gemini" />
+<img src="https://img.shields.io/badge/xAI_Grok-000000?style=flat-square&logo=x&logoColor=white" alt="xAI Grok" />
+<img src="assets/badges/kimi.svg" alt="Kimi AI" />
+<img src="https://img.shields.io/badge/Ollama_(Local_LLM)-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama (Local LLM)" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
 
 ### 💻 Full Stack & Cloud
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="assets/badges/aws.svg" alt="AWS" />
 
 ### 🗄️ Databases & ORM
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=python&logoColor=white" alt="SQLAlchemy" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
 
 ### 🛠️ Tools & Environments
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" />
+<img src="assets/badges/vscode.svg" alt="VS Code" />
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+<img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity" />
 
 ### 🎨 3D Modeling & Creative Tech
-<img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" />
-<img src="https://img.shields.io/badge/ComfyUI-FF0055?style=flat-square&logo=ai&logoColor=white" />
-<img src="https://img.shields.io/badge/StabilityMatrix-00A67E?style=flat-square&logo=stabilityai&logoColor=white" />
+<img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
+<img src="https://img.shields.io/badge/ComfyUI-FF0055?style=flat-square" alt="ComfyUI" />
+<img src="https://img.shields.io/badge/StabilityMatrix-00A67E?style=flat-square" alt="StabilityMatrix" />
 
 </td>
 </tr>
@@ -90,11 +93,7 @@ I combine modern web architectures with advanced AI technologies to automate pro
 ## 📊 Analytics & Impact
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/salihoglueyup/salihoglueyup/main/github-metrics-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/salihoglueyup/salihoglueyup/main/github-metrics-light.svg">
-    <img src="https://raw.githubusercontent.com/salihoglueyup/salihoglueyup/main/github-metrics-light.svg" alt="GitHub Metrics" width="100%">
-  </picture>
+  <img src="github-metrics.svg" alt="GitHub Metrics" width="100%">
 </div>
 
 ---
@@ -137,7 +136,7 @@ I combine modern web architectures with advanced AI technologies to automate pro
 ## 🔗 Connect With Me
 
 <div align="center">
-  <a href="https://linkedin.com/in/eyupzekisalihoglu"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/eyupzekisalihoglu"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
   <a href="https://medium.com/@eyupzekisalihoglu"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="mailto:eyupzekisalihoglu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </div>
@@ -147,7 +146,7 @@ I combine modern web architectures with advanced AI technologies to automate pro
 ## 🌍 Location & Availability
 
 <div align="center">
-  <img src="https://img.shields.io/badge/📍_Location-İstanbul,_Türkiye-eeeeee?style=flat-square&logoColor=black" />
-  <img src="https://img.shields.io/badge/🕐_Timezone-UTC+3_(Europe/Istanbul)-eeeeee?style=flat-square&logoColor=black" />
-  <img src="https://img.shields.io/badge/📅_Availability-Open_to_Collaborate-eeeeee?style=flat-square&logoColor=black" />
+  <img src="https://img.shields.io/badge/📍_Location-İstanbul,_Türkiye-eeeeee?style=flat-square&logoColor=black" alt="Location: İstanbul, Türkiye" />
+  <img src="https://img.shields.io/badge/🕐_Timezone-UTC+3_(Europe/Istanbul)-eeeeee?style=flat-square&logoColor=black" alt="Timezone: UTC+3 (Europe/Istanbul)" />
+  <img src="https://img.shields.io/badge/📅_Availability-Open_to_Collaborate-eeeeee?style=flat-square&logoColor=black" alt="Availability: Open to Collaborate" />
 </div>
