@@ -30,30 +30,10 @@
 ## Selected projects
 
 <div align="center">
-  <a href="https://salihoglueyup.vercel.app/en/projects/university-information-system">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/en/ubis-dark.png">
-      <img src="assets/projects/en/ubis.png" alt="University Information System" width="410">
-    </picture>
-  </a>
-  <a href="https://salihoglueyup.vercel.app/en/projects/cyberguard-ai">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/en/cyberguard-dark.png">
-      <img src="assets/projects/en/cyberguard.png" alt="CyberGuard AI" width="410">
-    </picture>
-  </a>
-  <a href="https://salihoglueyup.vercel.app/en/projects/univercity">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/en/univercity-dark.png">
-      <img src="assets/projects/en/univercity.png" alt="UniverCity" width="410">
-    </picture>
-  </a>
-  <a href="https://salihoglueyup.vercel.app/en/projects/ecozyon-tech">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/en/ecozyon-dark.png">
-      <img src="assets/projects/en/ecozyon.png" alt="Ecozyon Tech" width="410">
-    </picture>
-  </a>
+  <a href="https://salihoglueyup.vercel.app/en/projects/university-information-system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/en/ubis-dark.png"><img src="assets/projects/en/ubis.png" alt="University Information System" width="410"></picture></a>
+  <a href="https://salihoglueyup.vercel.app/en/projects/cyberguard-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/en/cyberguard-dark.png"><img src="assets/projects/en/cyberguard.png" alt="CyberGuard AI" width="410"></picture></a>
+  <a href="https://salihoglueyup.vercel.app/en/projects/univercity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/en/univercity-dark.png"><img src="assets/projects/en/univercity.png" alt="UniverCity" width="410"></picture></a>
+  <a href="https://salihoglueyup.vercel.app/en/projects/ecozyon-tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/en/ecozyon-dark.png"><img src="assets/projects/en/ecozyon.png" alt="Ecozyon Tech" width="410"></picture></a>
 </div>
 
 <br/>

@@ -30,30 +30,10 @@
 ## Seçili projeler
 
 <div align="center">
-  <a href="https://salihoglueyup.vercel.app/projeler/universite-bilgi-sistemi">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/ubis-dark.png">
-      <img src="assets/projects/tr/ubis.png" alt="Üniversite Bilgi Sistemi" width="410">
-    </picture>
-  </a>
-  <a href="https://salihoglueyup.vercel.app/projeler/cyberguard-ai">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/cyberguard-dark.png">
-      <img src="assets/projects/tr/cyberguard.png" alt="CyberGuard AI" width="410">
-    </picture>
-  </a>
-  <a href="https://salihoglueyup.vercel.app/projeler/univercity">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/univercity-dark.png">
-      <img src="assets/projects/tr/univercity.png" alt="UniverCity" width="410">
-    </picture>
-  </a>
-  <a href="https://salihoglueyup.vercel.app/projeler/ecozyon-tech">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/ecozyon-dark.png">
-      <img src="assets/projects/tr/ecozyon.png" alt="Ecozyon Tech" width="410">
-    </picture>
-  </a>
+  <a href="https://salihoglueyup.vercel.app/projeler/universite-bilgi-sistemi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/ubis-dark.png"><img src="assets/projects/tr/ubis.png" alt="Üniversite Bilgi Sistemi" width="410"></picture></a>
+  <a href="https://salihoglueyup.vercel.app/projeler/cyberguard-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/cyberguard-dark.png"><img src="assets/projects/tr/cyberguard.png" alt="CyberGuard AI" width="410"></picture></a>
+  <a href="https://salihoglueyup.vercel.app/projeler/univercity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/univercity-dark.png"><img src="assets/projects/tr/univercity.png" alt="UniverCity" width="410"></picture></a>
+  <a href="https://salihoglueyup.vercel.app/projeler/ecozyon-tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tr/ecozyon-dark.png"><img src="assets/projects/tr/ecozyon.png" alt="Ecozyon Tech" width="410"></picture></a>
 </div>
 
 <br/>
